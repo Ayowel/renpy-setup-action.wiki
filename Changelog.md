@@ -2,6 +2,8 @@
 
 ## Release candidate
 
+## v1.1.0
+
 ### Features
 
 * [#10](https://github.com/Ayowel/renpy-setup-action/pull/10) Add android SDK install and build
