@@ -1,0 +1,38 @@
+# Changelog
+
+## Release candidate
+
+### Features
+
+* [#10](https://github.com/Ayowel/renpy-setup-action/pull/10) Add android SDK install and build
+
+### Fixes
+
+* [#9](https://github.com/Ayowel/renpy-setup-action/pull/9) Update `update/current.json` after a DLC install
+* [#11](https://github.com/Ayowel/renpy-setup-action/pull/11) Use absolute paths instead of relative ones for action outputs even when a relative `install_dir` is provided.
+
+### Deprecation
+
+* [#7](https://github.com/Ayowel/renpy-setup-action/pull/7) Deprecate implicit installs. An error will be logged for jobs that use it until it is definitely removed.
+
+### Miscellaneous
+
+* [#5](https://github.com/Ayowel/renpy-setup-action/pull/5) and [#8](https://github.com/Ayowel/renpy-setup-action/pull/8) Testing improvements
+* [#6](https://github.com/Ayowel/renpy-setup-action/pull/6), [#13](https://github.com/Ayowel/renpy-setup-action/pull/13), and [#14](https://github.com/Ayowel/renpy-setup-action/pull/14) Code architecture changes
+* [#15](https://github.com/Ayowel/renpy-setup-action/pull/15) Add development branch for PRs and testing branch for integration tests during development
+
+## v1.0.0
+
+### Features
+
+* Added distribute and lint actions
+
+### Others
+
+* Added numerous unit tests
+
+## v0.1.0
+
+Initial release
+
+Easily load Ren'Py and DLCs for linting and building.
