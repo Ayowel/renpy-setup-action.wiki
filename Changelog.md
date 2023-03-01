@@ -2,11 +2,16 @@
 
 ## Release candidate
 
+### Features
+
+* [#16](https://github.com/Ayowel/renpy-setup-action/pull/16) Add exec action for arbitrary Ren'Py command runs
+
 ## v1.1.0
 
 ### Features
 
 * [#10](https://github.com/Ayowel/renpy-setup-action/pull/10) Add android SDK install and build
+* [#8](https://github.com/Ayowel/renpy-setup-action/pull/8) Add support for windows and macos runners
 
 ### Fixes
 
