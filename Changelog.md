@@ -1,10 +1,20 @@
 # Changelog
 
-## Release candidate
+## v1.2.0
 
 ### Features
 
-* [#16](https://github.com/Ayowel/renpy-setup-action/pull/16) Add exec action for arbitrary Ren'Py command runs
+* [#16](https://github.com/Ayowel/renpy-setup-action/pull/16) Add `exec` action for arbitrary Ren'Py command runs
+* [#18](https://github.com/Ayowel/renpy-setup-action/pull/18) Add `nothing` action. This action is a noop for os-specific outputs usage.
+* [#19](https://github.com/Ayowel/renpy-setup-action/pull/19) Add `translate` action
+
+### Fixes
+
+* [#17](https://github.com/Ayowel/renpy-setup-action/pull/17) Fix an issue that prevented the action's execution on MacOS runners
+
+### Miscellaneous
+
+* Updated README to use cache in all workflow examples and make it shorter and more readable
 
 ## v1.1.0
 
