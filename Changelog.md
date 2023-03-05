@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.1
+
+### Fixes
+
+* [#19](https://github.com/Ayowel/renpy-setup-action/pull/19) Fix issue that made the translate action unusable
+
+### Changes
+
+* [#19](https://github.com/Ayowel/renpy-setup-action/pull/19) If no language is provided to the translate action, the required languages will automatically be detected and the action will fail if none could be found
+
 ## v1.2.0
 
 ### Features
