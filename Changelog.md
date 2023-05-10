@@ -1,5 +1,19 @@
 # Changelog
 
+## v2.0.0
+
+This version comes with numerous changes in the way Ren'Py can be installed
+
+### Features
+
+* [#21](https://github.com/Ayowel/renpy-setup-action/pull/21) We now install the latest Ren'Py release by default (previous versions were locked on 8.0.3)
+* [#21](https://github.com/Ayowel/renpy-setup-action/pull/21) Download from GitHub by default - improves install speed for recent Ren'Py versions by downloading from Ren'Py releases. Github-based versions support partial version numbers such as `8.` or `8.0.` for lower maintenance
+* [#21](https://github.com/Ayowel/renpy-setup-action/pull/21) Install a custom Ren'Py version by setting parameters with your GitHub repository's or your website's information
+
+### Changes:
+
+* [#21](https://github.com/Ayowel/renpy-setup-action/pull/21) Implemented deprecations - the install step won't occur implicitely if a different action is programmed and no Ren'Py install is found
+
 ## v1.2.1
 
 ### Fixes
